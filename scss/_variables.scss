@@ -1,0 +1,13 @@
+$menuColor: #0051ff;
+$primaryColor: darken($menuColor, 5%); 
+$secondaryColor: #7c1d47;
+$accentColor: #3990c3;
+$greyColor: #ccc;
+$activeColor: lighten($menuColor, 10%);
+
+$defaultFont:"League Spartan", sans-serif;
+$lightWeight: 300;
+$normalWeight: 500;
+$leading: 150%;
+
+$gutter: 10px;

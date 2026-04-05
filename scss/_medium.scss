@@ -1,0 +1,19 @@
+/* NAVIGATION STUFF GOES HERE  */
+
+nav {
+    img {
+        display: none;
+    }
+    span {
+        display: block;
+        color: white;
+        padding: 1rem;
+        font-weight: 400;
+    }
+}
+
+#thirdSection {
+    div#sectionDiv {
+        grid-template-columns: 1fr 1fr;
+    }
+}

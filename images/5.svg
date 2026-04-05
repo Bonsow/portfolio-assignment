@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 512 512">
+  <!-- Generator: Adobe Illustrator 30.0.0, SVG Export Plug-In . SVG Version: 2.1.1 Build 123)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #fff;
+      }
+
+      .st1 {
+        display: none;
+        font-family: 8-Heavy, 8;
+        font-size: 657.8px;
+        font-weight: 800;
+      }
+    </style>
+  </defs>
+  <text class="st1" transform="translate(74.5 464.2)"><tspan x="0" y="0">1</tspan></text>
+  <text class="st1" transform="translate(11.6 464.2)"><tspan x="0" y="0">2</tspan></text>
+  <text class="st1" transform="translate(9.7 464.2)"><tspan x="0" y="0">3</tspan></text>
+  <text class="st1" transform="translate(5.1 464.2)"><tspan x="0" y="0">4</tspan></text>
+  <path class="st0" d="M35.3,224.8V69.5h439.4l-3.9,158.5c-56.6-37.5-122.3-53.3-157.2-53.3s-41.4,3.9-41.4,17.1c0,45.4,210.5-6.6,210.5,144.1s-50,141.4-163.8,141.4-199.3-10.5-289.4-2.6l3.9-228.3c52,21.7,125.6,36.8,169.7,36.8s35.5-7.2,35.5-19.7c0-27-84.9-32.2-203.3-38.8Z"/>
+</svg>
